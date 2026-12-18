@@ -30,7 +30,7 @@ jobs:
       - uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4.0.3
         id: filter
         with:
-          base: "main" # needed to set as a called workflow does not have direct access to repository.default_branch
+          base: "master" # needed to set as a called workflow does not have direct access to repository.default_branch
           # The default quantifier ORs the patterns of a filter, so a negated
           # pattern would never exclude anything. With some-with-excludes a
           # file counts when it matches a pattern and no negated pattern.
